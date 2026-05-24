@@ -1,0 +1,40 @@
+{
+    "users": [
+        7061092833
+    ],
+    "services_data": {},
+    "forward_groups": [],
+    "main_otp_link": "https://t.me/",
+    "watermark": "5",
+    "force_join_enabled": false,
+    "force_join_channels": [],
+    "traffic_group_link": "https://t.me/+aBpN_vJ4QYYxM2Yy",
+    "otp_counts": {},
+    "leaderboard": {},
+    "balances": {
+        "7061092833": 50.0
+    },
+    "refers": {},
+    "withdrawals": [],
+    "settings": {
+        "withdraw_status": true,
+        "min_withdraw": 100.0,
+        "otp_reward": 0.1,
+        "refer_reward": 2.0,
+        "withdraw_group": "",
+        "cooldown": 60,
+        "num_per_request": 3,
+        "support_link": "https://t.me/ITZ_EKBALL",
+        "withdraw_methods": [
+            "Upi"
+        ]
+    },
+    "api_keys": [
+        "nxa_cf9fa0caf7cce211d8f4b77c547fc149488074da",
+        "nxa_18a65c66cae0d03415074590a0b9a2a5b0d48ada",
+        "nxa_1a8e48294b8dce3a7c2e899c1d25a9a0044d4711"
+    ],
+    "extra_admins": [],
+    "banned_users": [],
+    "traffic_logs": []
+}
